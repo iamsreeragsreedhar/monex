@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "588642861436",
+    "project_id": "monex-93459",
+    "storage_bucket": "monex-93459.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588642861436:android:419d16265ed8782a5524f9",
+        "android_client_info": {
+          "package_name": "com.example.monex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAjM4NQizu1QE5ewzVuHDfG79voOUj7rI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
