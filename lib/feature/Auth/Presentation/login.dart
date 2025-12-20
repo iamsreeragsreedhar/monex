@@ -25,7 +25,7 @@ class LoginScreen extends StatefulWidget {
 
 class _LoginScreenState extends State<LoginScreen> {
   TextEditingController email = TextEditingController(
-    text: "Sreeragsreedhar49@gmail.com",
+    text: "sreeragsreedhar1@gmail.com",
   );
   TextEditingController password = TextEditingController(text: "Sreerag@1234");
   final _formkey = GlobalKey<FormState>();
@@ -64,6 +64,8 @@ class _LoginScreenState extends State<LoginScreen> {
           ScaffoldMessenger.of(
             context,
           ).showSnackBar(SnackBar(content: Text(state.msg)));
+            context.go("/home");
+
         }
         if (state.statustype == Authtype.error &&
             state.wrktype == AuthWorkType.login) {
@@ -80,21 +82,13 @@ class _LoginScreenState extends State<LoginScreen> {
 
           if (state.statustype == Authtype.completed &&
             state.wrktype == AuthWorkType.googleSignin) {
-          // CustomQuickAlert.success(
-          //   lottieAsset: "assets/lottie/loading.json",
-          //   titleColor: ColorConstants.PrimaryColor,
-          //   confirmBtnColor: ColorConstants.PrimaryColor,
-          //   title: 'Success',
-          //   message: state.msg,
-          //   onConfirm: () {
-          //     // context.go("/login");
-          //   },
-          // );
+          
           print("❌⭕ checking test sign In ⭕❌");
           log("google signin success");
           // ScaffoldMessenger.of(
           //   context,
           // ).showSnackBar(SnackBar(content: Text(state.msg)));
+          context.go('/home');
         }
 
          if (state.statustype == Authtype.error &&

@@ -3,7 +3,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:monex/core/Routes/routes.dart';
 import 'package:monex/core/di/service_locator.dart';
+import 'package:monex/feature/Addacount/Presentation/bloc/addaccount/addaccount_bloc.dart';
 import 'package:monex/feature/Auth/Presentation/bloc/auth/auth_bloc.dart';
+import 'package:monex/feature/Homepage/Presentation/bloc/home_bloc.dart';
 import 'package:monex/feature/splash_screen/splash_screen.dart';
 import 'package:monex/firebase_options.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -25,6 +27,8 @@ class MyApp extends StatelessWidget {
     return MultiBlocProvider(
       providers: [
         BlocProvider(create: (context) => AuthBloc(sl(), sl(), sl(), sl())),
+        BlocProvider(create: (context) => AddaccountBloc(sl())),
+        BlocProvider(create: (context) => HomeBloc(sl())),
       ],
       child: MaterialApp.router(
         routerConfig: routes,

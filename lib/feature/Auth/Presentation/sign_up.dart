@@ -36,15 +36,15 @@ class _LoginScreenState extends State<SignupScreen> {
   );
   final _signupformkey = GlobalKey<FormState>();
 
-  // @override
-  // void dispose() {
-  //   name.dispose();
-  //   mail.dispose();
-  //   password.dispose();
-  //   phone.dispose();
-  //   confirmpassword.dispose();
-  //   super.dispose();
-  // }
+  @override
+  void dispose() {
+    name.dispose();
+    mail.dispose();
+    password.dispose();
+    phone.dispose();
+    confirmpassword.dispose();
+    super.dispose();
+  }
 
   clearTextfield() {
     name.clear();

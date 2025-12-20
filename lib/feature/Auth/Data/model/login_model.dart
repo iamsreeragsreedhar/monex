@@ -6,11 +6,7 @@ class LoginModel extends LoginEntity {
     required String email,
     required String password,
     required usermodel,
-  }) : super(
-         email: email,
-         password: password,
-         userentity: usermodel
-       );
+  }) : super(email: email, password: password, userentity: usermodel);
 }
 
 class UserModel extends UserEntity {
